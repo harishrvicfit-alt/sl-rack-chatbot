@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T15:37:14.441Z",
+  "generatedAt": "2026-12-03T03:55:59.132Z",
   "sourceUrl": "https://www.sl-rack.com/downloads",
   "documentCount": 101,
-  "chunkCount": 1529,
+  "chunkCount": 1532,
   "documents": [
     {
       "id": "doc-1",
@@ -553,8 +553,8 @@
       "localText": "data/sl-rack-text/108-Schneefang.json",
       "pageCount": 6,
       "chunkCount": 6,
-      "sourceBytes": 1529134,
-      "sourceSha256": "9d6a90af99103d279d9e97360d24cc55ce203e29c370c2cf305afb468386c7cd"
+      "sourceBytes": 1620971,
+      "sourceSha256": "28496f409957aa3e7181a6616537b0d143eb6142be199a59a4004b789f07ddef"
     },
     {
       "id": "doc-136",
@@ -601,8 +601,8 @@
       "localText": "data/sl-rack-text/047-Montage-Wartungsanleitung-Freiflachensystem-Pfettensystem-P101.json",
       "pageCount": 62,
       "chunkCount": 84,
-      "sourceBytes": 6632637,
-      "sourceSha256": "5ba65e74dbe7859b99edcc04632f7c58b3a6a7a12f303c01230b2ca262c9a337"
+      "sourceBytes": 6626041,
+      "sourceSha256": "5c58ac64d95ee44ad122c95fc2660a841eb2544d6bd71b0c0eef2caec3a31ee9"
     },
     {
       "id": "doc-48",
@@ -647,10 +647,10 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Flachdachsystem_SL_Fast_Flat/SL_Rack_Flachdachsystem-SL_Fast_Flat-Montageanleitung-DE.pdf",
       "localPdf": "data/sl-rack-documents/144-Montage-Wartungsanleitung-Flachdachsystem-SL-Fast-Flat.pdf",
       "localText": "data/sl-rack-text/144-Montage-Wartungsanleitung-Flachdachsystem-SL-Fast-Flat.json",
-      "pageCount": 53,
-      "chunkCount": 64,
-      "sourceBytes": 4872167,
-      "sourceSha256": "5223cd6c229f777b720bebf991280ca4e6f871d4acc0a5ed735da3585ec27f74"
+      "pageCount": 56,
+      "chunkCount": 67,
+      "sourceBytes": 4918381,
+      "sourceSha256": "1fc396793d20518f75a37a189c83553b566ad12765e9fa951651f1d196b1ba92"
     },
     {
       "id": "doc-52",
@@ -14102,13 +14102,18 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Produktblaetter/Schneefang/SL_Rack-Schneefang-Produktblatt-V01-DE.pdf",
       "localPdf": "data/sl-rack-documents/108-Schneefang.pdf",
       "page": 1,
-      "content": "SL Rack GmbH | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de SCHNEEFANGSET Ihre Vorteile mit unseren Produkten » Direkte Montage im SL Rack RAIL. » Erhältlich in RAL 8004 Kupferbraun (Ziegelrot) oder RAL 7016 Anthrazit. » Kein zusätzlicher Schneefang erforderlich. » Vergrößerung der nutzbaren Modulfläche. » Länge variabel durch kürzbares Rohr. » Material: Aluminium (pulverbeschichtet), Edelstahl, Nylon. PRODUKTBLATT * Es gelten unsere Garantiebedingungen. Diese sind auf unserer Webseite einsehbar unter www.sl-rack.de Haltbarkeits- 10 Jahre Garantie*",
+      "content": "SL Rack GmbH | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de SCHNEEFANG Ihre Vorteile mit unseren Produkten » Direkte Montage im SL Rack RAIL. » Erhältlich in RAL 8004 Kupferbraun (Ziegelrot) oder RAL 7016 Anthrazit. » Kein zusätzlicher Schneefang erforderlich. » Vergrößerung der nutzbaren Modulfläche. » Länge variabel durch kürzbares Rohr. » Material: Aluminium (pulverbeschichtet), Edelstahl, Nylon. » Schneefanghalter » Schneefang-Set Ein Schneefang-Set besteht aus einem Schneefanghalter, einem RAIL 40 (Länge 2.400 mm) und zwei Kreuzverbindern. PRODUKTBLATT * Es gelten unsere Garantiebedingungen. Diese sind auf unserer Webseite einsehbar unter www.sl-rack.de Haltbarkeits- 10 Jahre Garantie*",
       "keywords": [
-        "sl-rack",
         "schneefang",
+        "sl-rack",
         "rack",
         "www",
+        "rail",
         "ral",
+        "länge",
+        "schneefanghalter",
+        "schneefang-set",
+        "einem",
         "produktblätter",
         "gmbh",
         "83527",
@@ -14116,12 +14121,7 @@
         "tel",
         "8072",
         "3767-0",
-        "sales",
-        "schneefangset",
-        "ihre",
-        "vorteile",
-        "unseren",
-        "produkten"
+        "sales"
       ]
     },
     {
@@ -14132,26 +14132,26 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Produktblaetter/Schneefang/SL_Rack-Schneefang-Produktblatt-V01-DE.pdf",
       "localPdf": "data/sl-rack-documents/108-Schneefang.pdf",
       "page": 2,
-      "content": "2 SCHNEEFANGSET SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de Zubehör Farbe nach Kundenwunsch: Unsere sechs Basiskomponenten RAILs, Dachhaken 3D SL Alu, Mittel klemme Vario, Endklemme Vario, Innenverbinder RAIL 2.0 und die RAIL Schienenabdeckung können auch in Wunschfarbe zur optische Anpassung der Unterkonstruktion gemäß gesetzlicher Vorgaben (z. B. Denkmalschutz) geliefert werden, wenn ein einheitliches Gesamtbild der PV-Anlage und der Unterkonstruktion vorgesehen ist. 4x Abdeckkappe Art.-Nr. 91771-04 4x Befestigungsschelle Art.-Nr. 91771-05 Rohrverbinder Art.-Nr. 91771-03 RAIL Schienenabdeckung Art.-Nr. 97740-00 Kunststoff-Endkappe RAIL 40, Farbe nach Kundenwunsch Art.-Nr. 97460-00 Schneefanghalter Art.-Nr. 91772-01 RAL 8004 Kupferbraun (Ziegelrot) Art.-Nr. 91772-02 RAL 7016 Anthrazit 4x Schneefang-Set Art.-Nr. 91770-01 RAL 8004 Kupferbraun (Ziegelrot) Art.-Nr. 91770-02 RAL 7016 Anthrazit 2x Schneefangrohr, Länge 3.000 mm Art.-Nr. 91771-01 RAL 8004 Kupferbraun (Ziegelrot) Art.-Nr. 91771-02 RAL 7016 Anthrazit Für horizontal verlegte Rails: Schneefang-Set Für vertikal verlegte Rails: Schneefanghalter Bitte beachten: Das Rail muss mindestens 18 cm zur Modulkante überstehen. Für einen SL Rack Schneefang mit 3 Meter Länge werden die nachfolgenden Komponenten zusätzlich zur PV-Anlage benötigt. Zur Verlängerung des Schneefangs ersetzt ein Verbinder (Art.-Nr. 91771-03) zwei Abdeck- kappen. Das Schneefang-Set besteht aus einem Schneefanghalter, einem RAIL 40 (Länge 2.400 mm), optional mit Schienenabdeckung und zwei Kreuzverbinder. Komponenten",
+      "content": "2 SCHNEEFANG SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de Farbe nach Kundenwunsch: Unsere sechs Basiskomponenten RAILs, Dachhaken 3D SL Alu, Mittel klemme, Endklemme, Innenverbinder RAIL 2.0 und die RAIL Schienenabdeckung können auch in Wunschfarbe zur optischen Anpassung der Unter- konstruktion gemäß gesetzlicher Vorgaben (z. B. Denkmalschutz) geliefert werden, wenn ein einheitliches Gesamtbild der PV-Anlage und der Unterkonstruktion vorgesehen ist. Abdeckkappe Art.-Nr. 91771-04 Befestigungsschelle Art.-Nr. 91771-05 Rohrverbinder Art.-Nr. 91771-03 RAIL Schienenabdeckung Farbe nach Kundenwunsch Art.-Nr. 97740-00 Endklemme ohne Erdung Farbe nach Kundenwunsch Art.-Nr. 97112-00 Kunststoff-Endkappe RAIL 40, RAL 8012 Rotbraun Art.-Nr. 94640-07 Dachhaken 3D SL Alu L RAL 8012 Rotbraun Art.-Nr. 18100-01 Schneefanghalter Art.-Nr. 91772-01 RAL 8004 Kupferbraun (Ziegelrot) Art.-Nr. 91772-02 RAL 7016 Anthrazit Schneefangrohr, Länge 3.000 mm Art.-Nr. 91771-01 RAL 8004 Kupferbraun (Ziegelrot) Art.-Nr. 91771-02 RAL 7016 Anthrazit Schneefang-Set Für horizontal verlegte Rails: Schneefanghalter Für vertikal verlegte Rails: Bitte beachten: Das Rail muss mindestens 18 cm zur Modulkante überstehen. Zubehör Schneefang-Set Art.-Nr. 91770-01 RAL 8004 Kupferbraun (Ziegelrot) Art.-Nr. 91770-02 RAL 7016 Anthrazit",
       "keywords": [
         "art",
         "-nr",
-        "rail",
         "ral",
+        "rail",
+        "farbe",
+        "nach",
+        "kundenwunsch",
         "rails",
-        "schienenabdeckung",
-        "schneefanghalter",
         "8004",
         "kupferbraun",
         "ziegelrot",
         "7016",
         "anthrazit",
-        "schneefang-set",
-        "länge",
         "schneefang",
-        "rack",
         "sl-rack",
-        "farbe"
+        "dachhaken",
+        "alu",
+        "endklemme"
       ]
     },
     {
@@ -14162,11 +14162,11 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Produktblaetter/Schneefang/SL_Rack-Schneefang-Produktblatt-V01-DE.pdf",
       "localPdf": "data/sl-rack-documents/108-Schneefang.pdf",
       "page": 3,
-      "content": "3 1 3 2 4 10 Nm10 Nm 5 6 10 Nm10 Nm 10 Nm10 Nm SCHNEEFANGSET SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de Montageablauf Montagehinweis: Genaue Vorgaben zur Montage und Auslegung des Schneefangs entnehmen Sie dem ZDVH oder der für ihren Standort gültigen Landesbauordnung. Der Abstand der Schneefangohre und dem letzten Befestigungspunkt im Dach darf 50 cm nicht überschreiten. Der Schneefanghalter darf nicht über die Dachkante überstehen. Schieben Sie das Schneefang (Art.-Nr. 91770) von unten in das RAIL. Achtung: Der Abstand zwischen dem Schneefangrohr und dem letzten Befestigungspunkt im Dach darf 50 cm nicht überschreiten. Befestigen Sie die Kreuzverbinder mit Dreh moment (10 Nm). Beachten Sie, dass der der Überstand maximal bündig mit der Dachkante sein darf. Befestigen Sie das Modul mit der Endklemme (10 Nm). Schieben Sie die Schneefangrohre in die Aussparungen des Schneefanghalters. Drücken Sie die Endkappen in die Schneefang rohre. Um mehrere Schneefangrohre zu koppeln, ersetzen Sie die Endkappen durch den Rohrverbinder (Art.-Nr. 91771-03). Befestigen Sie die Schneefangrohre wie gezeigt mit den Befestigungsschellen.",
+      "content": "3 1 3 2 4 10 Nm10 Nm 5 6 10 Nm10 Nm 10 Nm10 Nm SCHNEEFANG SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de Montageablauf Montagehinweis: Genaue Vorgaben zur Montage und Auslegung des Schneefangs entnehmen Sie dem ZDVH oder der für ihren Standort gültigen Landesbauordnung. Der Abstand der Schneefangohre und dem letzten Befestigungspunkt im Dach darf 50 cm nicht überschreiten. Der Schneefanghalter darf nicht über die Dachkante überstehen. Schieben Sie das Schneefang (Art.-Nr. 91770) von unten in das RAIL. Achtung: Der Abstand zwischen dem Schneefangrohr und dem letzten Befestigungspunkt im Dach darf 50 cm nicht überschreiten. Befestigen Sie die Kreuzverbinder mit Dreh moment (10 Nm). Beachten Sie, dass der der Überstand maximal bündig mit der Dachkante sein darf. Befestigen Sie das Modul mit der Endklemme (10 Nm). Schieben Sie die Schneefangrohre in die Aussparungen des Schneefanghalters. Drücken Sie die Endkappen in die Schneefang rohre. Um mehrere Schneefangrohre zu koppeln, ersetzen Sie die Endkappen durch den Rohrverbinder (Art.-Nr. 91771-03). Befestigen Sie die Schneefangrohre wie gezeigt mit den Befestigungsschellen.",
       "keywords": [
         "sie",
-        "darf",
         "schneefang",
+        "darf",
         "nm10",
         "nicht",
         "befestigen",
@@ -14192,16 +14192,15 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Produktblaetter/Schneefang/SL_Rack-Schneefang-Produktblatt-V01-DE.pdf",
       "localPdf": "data/sl-rack-documents/108-Schneefang.pdf",
       "page": 4,
-      "content": "4 1 3 2 SCHNEEFANGSET SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de Montageablauf bei Trapezdach – Direktmontage auf ROMA-Klemme Montagematerial: Zur Befestigung werden Schneefanghalter und Schneefangrohre sowie gewünschtes Zubehör benötigt. Befestigen Sie eine zweite Roma-Klemme unterhalb der bestehenden Roma-Klemme und montieren Sie den Schneefanghalter über die beiden Falz- klemmen. Befestigen Sie die Modulklemme in den Aussparun- gen des Schneefanghalters.",
+      "content": "4 1 3 2 SCHNEEFANG SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de Montageablauf bei Trapezdach – Direktmontage auf ROMA-Klemme Montagematerial: Zur Befestigung werden Schneefanghalter und Schneefangrohre sowie gewünschtes Zubehör benötigt. Befestigen Sie eine zweite Roma-Klemme unterhalb der bestehenden Roma-Klemme und montieren Sie den Schneefanghalter über die beiden Falz- klemmen. Befestigen Sie die Modulklemme in den Aussparun- gen des Schneefanghalters.",
       "keywords": [
         "roma-klemme",
         "sie",
+        "schneefang",
         "sl-rack",
         "schneefanghalter",
         "befestigen",
-        "schneefang",
         "produktblätter",
-        "schneefangset",
         "rack",
         "gmbh",
         "münchener",
@@ -14211,7 +14210,8 @@
         "tel",
         "8072",
         "3767-0",
-        "sales"
+        "sales",
+        "www"
       ]
     },
     {
@@ -14222,12 +14222,12 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Produktblaetter/Schneefang/SL_Rack-Schneefang-Produktblatt-V01-DE.pdf",
       "localPdf": "data/sl-rack-documents/108-Schneefang.pdf",
       "page": 5,
-      "content": "5 1 3 2 SCHNEEFANGSET SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de Montageablauf bei Trapezdach – mit RAIL und ROMA-Klemme Montagehinweis: Genaue Vorgaben zur Montage und Auslegung des Schneefangs entnehmen Sie dem ZDVH oder der für ihren Standort gültigen Landesbauordnung. Der Abstand der Schneefangohre und dem letzten Befestigungspunkt im Dach darf 50 cm nicht überschreiten. Der Schneefanghalter darf nicht über die Dachkante überstehen. Montagematerial: Zur Befestigung werden das Schneefangset und die Schneefangrohre benötigt. Schieben Sie das Schneefang-Set (Art.-Nr. 91770) von unten in das RAIL. Achtung: Der Abstand zwischen dem Schneefangrohr und dem letzten Befestigungspunkt im Dach darf 50 cm nicht überschreiten. Befestigen Sie die Kreuzverbinder mit Dreh moment (10 Nm). Beachten Sie, dass der der Überstand maximal bündig mit der Dachkante sein darf.",
+      "content": "5 1 3 2 SCHNEEFANG SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de Montageablauf bei Trapezdach – mit RAIL und ROMA-Klemme Montagehinweis: Genaue Vorgaben zur Montage und Auslegung des Schneefangs entnehmen Sie dem ZDVH oder der für ihren Standort gültigen Landesbauordnung. Der Abstand der Schneefangohre und dem letzten Befestigungspunkt im Dach darf 50 cm nicht überschreiten. Der Schneefanghalter darf nicht über die Dachkante überstehen. Montagematerial: Zur Befestigung werden das Schneefangset und die Schneefangrohre benötigt. Schieben Sie das Schneefang-Set (Art.-Nr. 91770) von unten in das RAIL. Achtung: Der Abstand zwischen dem Schneefangrohr und dem letzten Befestigungspunkt im Dach darf 50 cm nicht überschreiten. Befestigen Sie die Kreuzverbinder mit Dreh moment (10 Nm). Beachten Sie, dass der der Überstand maximal bündig mit der Dachkante sein darf.",
       "keywords": [
         "sie",
         "darf",
         "nicht",
-        "schneefangset",
+        "schneefang",
         "sl-rack",
         "rail",
         "abstand",
@@ -14236,12 +14236,12 @@
         "dach",
         "überschreiten",
         "dachkante",
-        "schneefang",
         "produktblätter",
         "rack",
         "gmbh",
         "münchener",
-        "straße"
+        "straße",
+        "83527"
       ]
     },
     {
@@ -14252,26 +14252,26 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Produktblaetter/Schneefang/SL_Rack-Schneefang-Produktblatt-V01-DE.pdf",
       "localPdf": "data/sl-rack-documents/108-Schneefang.pdf",
       "page": 6,
-      "content": "SCHNEEFANGSET Material Aluminium (pulverbeschichtet), Edelstahl, Nylon Statik Die Planung und Berechnung des Schneefangs müssen bauseits erfolgen. Bei der Planung von Schneefangsystemen sind statische Lastanforderungen nach EN 1991-1-3 und deren nationalen Anhängen (vormals DIN 1055-5) zu berücksichtigen. Es sind die Fachregeln des Dachdeckerhandwerks zu beachten. Technische Daten Technische Änderungen und Druckfehler vorbehalten. Stand 08/2026 V01 Kontaktieren Sie uns für Ihr persönliches Angebot: SL Rack GmbH Münchener Straße 1 83527 Haag i. OB E-Mail: sales@sl-rack.de Tel.: +49 8072 3767-0 www.sl-rack.de SL Rack Online- Bestellsystem SL Rack YouTube SL Rack Website Maximale Belastungswerte: Schneefanghalterabstand in cm (ca.): 40 cm 60 cm 80 cm 100 cm Stützlast in kg pro Meter (ca.): 250 kg 166 kg 125 kg 100 kg",
+      "content": "SCHNEEFANG Material Aluminium (pulverbeschichtet), Edelstahl, Nylon Statik Die Planung und Berechnung des Schneefangs müssen bauseits erfolgen. Bei der Planung von Schneefangsystemen sind statische Lastanforderungen nach EN 1991-1-3 und deren nationalen Anhängen (vormals DIN 1055-5) zu berücksichtigen. Es sind die Fachregeln des Dachdeckerhandwerks zu beachten. Hinweis Bei der Nachrüstung eines Schneefangsystems können zusätzliche Befestigungspunkte notwendig werden. Wie viele zusätzliche Befestigungspunkte erforderlich sind, ist bauseits durch eine statische Prüfung unter Berücksichtigung der jeweiligen Schneelastzone zu ermitteln. beachten Sie hierbei die in der Planung angegebene Resttragfähigkeit der Komponenten. Technische Daten Technische Änderungen und Druckfehler vorbehalten. Stand 11/2026 V01 Kontaktieren Sie uns für Ihr persönliches Angebot: SL Rack GmbH Münchener Straße 1 83527 Haag i. OB E-Mail: sales@sl-rack.de Tel.: +49 8072 3767-0 www.sl-rack.de SL Rack Online- Bestellsystem SL Rack YouTube SL Rack Website Maximale Belastungswerte: Schneefanghalterabstand in cm (ca.): 40 cm 60 cm 80 cm 100 cm Stützlast in kg pro Meter (ca.): 250 kg 166 kg 125 kg 100 kg",
       "keywords": [
         "rack",
         "planung",
-        "des",
         "sind",
+        "schneefang",
+        "des",
+        "bauseits",
+        "bei",
+        "statische",
+        "beachten",
+        "zusätzliche",
+        "befestigungspunkte",
+        "sie",
         "technische",
         "sl-rack",
         "100",
-        "schneefang",
         "produktblätter",
-        "schneefangset",
         "material",
-        "aluminium",
-        "pulverbeschichtet",
-        "edelstahl",
-        "nylon",
-        "statik",
-        "berechnung",
-        "schneefangs"
+        "aluminium"
       ]
     },
     {
@@ -17537,7 +17537,7 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Freiflaechensystem/SL_Rack-Freiflaeche-PfettensystemP101_Montageanleitung-DE.pdf",
       "localPdf": "data/sl-rack-documents/047-Montage-Wartungsanleitung-Freiflachensystem-Pfettensystem-P101.pdf",
       "page": 3,
-      "content": "3 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de INHALTSVERZEICHNIS 10. MONTAGE 28 10.1. Bindermontage ..................................................................................................................................... 28 10.1.1 Montage mit Diagonalverstrebung ...................................................................................................... 29 10.2. Montage Pfette .................................................................................................................................... 29 10.2.1 Stahlpfettenverbinder SPFV 80 – 630 mm............................................................................................. 31 10.3. Montage mit Pfetten-Binder-Gelenk (optional) .............................................................................32 10.3.1 Montage der Binderversteifung zusätzlich zum Pfetten-Binder-Gelenk .............................................. 34 10.4. Modulbefestigung von oben mit Pfettenklemmen Solo und Duo ....................................................36 10.5. Modulbefestigung von unten mit Klemme unten ...........................................................................37 10.6. Montage Adapter für bifaziale Module .................................................................................................38 10.7. Montage von Zubehörteilen .................................................................................................................40 10.7.1 Einteilige Druckplatten .......................................................................................................................... 40 10.7.2. Zweigeteilte Druckplatten – C-Rammprofil ....................................................",
+      "content": "3 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de INHALTSVERZEICHNIS 10. MONTAGE 28 10.1. Bindermontage ..................................................................................................................................... 28 10.1.1 Montage mit Diagonalverstrebung ...................................................................................................... 29 10.2. Montage Pfette .................................................................................................................................... 29 10.2.1 Stahlpfettenverbinder SPFV 80 – 630 mm............................................................................................. 31 10.3. Montage mit Pfetten-Binder-Gelenk (optional) ................................................................................... 32 10.3.1 Montage der Binderversteifung zusätzlich zum Pfetten-Binder-Gelenk .............................................. 34 10.4. Modulbefestigung von oben mit Pfettenklemmen Solo und Duo .........................................................36 10.5. Modulbefestigung von unten mit Klemme unten ................................................................................. 37 10.6. Montage Adapter für bifaziale Module .................................................................................................38 10.7. Montage von Zubehörteilen .................................................................................................................40 10.7.1 Einteilige Druckplatten .......................................................................................................................... 40 10.7.2. Zweigeteilte Druckplatten – C-Rammprofil .................................",
       "keywords": [
         "montage",
         "sl-rack",
@@ -17567,7 +17567,7 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Freiflaechensystem/SL_Rack-Freiflaeche-PfettensystemP101_Montageanleitung-DE.pdf",
       "localPdf": "data/sl-rack-documents/047-Montage-Wartungsanleitung-Freiflachensystem-Pfettensystem-P101.pdf",
       "page": 3,
-      "content": "Druckplatten .......................................................................................................................... 40 10.7.2. Zweigeteilte Druckplatten – C-Rammprofil ........................................................................................... 41 10.7.3. Zweigeteilte Druckplatten – W-Rammprofil ..........................................................................................42 10.7.4 Aluminiumstreben ................................................................................................................................ 43 10.7.5 Wechselrichterhalter ............................................................................................................................. 44 11. ANLAGE ERDEN 45 11.1. Gründe für die notwendige Schutzerdung ............................................................................................ 45 11.2. Module in den Potentialausgleich einbeziehen .................................................................................... 45 12. PFLEGE UND WARTUNG 46 12.1. Sicherheitshinweise .............................................................................................................................. 46 12.2. Verpflichtung des Betreibers und des Peronals .....................................................................................47 12.2.1. Verpflichtung des Betreibers ................................................................................................................47 12.2.2. Verpflichtung des Personals ................................................................................................................. 47 12.3. Geologie ........................................................................................................................",
+      "content": "10.7.1 Einteilige Druckplatten .......................................................................................................................... 40 10.7.2. Zweigeteilte Druckplatten – C-Rammprofil ........................................................................................... 41 10.7.3. Zweigeteilte Druckplatten – W-Rammprofil ..........................................................................................42 10.7.4 Aluminiumstreben ................................................................................................................................ 43 10.7.5 Wechselrichterhalter ............................................................................................................................. 44 11. ANLAGE ERDEN 45 11.1. Gründe für die notwendige Schutzerdung ............................................................................................ 45 11.2. Module in den Potentialausgleich einbeziehen .................................................................................... 45 12. PFLEGE UND WARTUNG 46 12.1. Sicherheitshinweise .............................................................................................................................. 46 12.2. Verpflichtung des Betreibers und des Peronals .....................................................................................47 12.2.1. Verpflichtung des Betreibers ................................................................................................................47 12.2.2. Verpflichtung des Personals ................................................................................................................. 47 12.3. Geologie .....................................................................................................",
       "keywords": [
         "des",
         "druckplatten",
@@ -17580,13 +17580,13 @@
         "pfettensystem",
         "p101",
         "montageanleitungen",
+        "einteilige",
         "c-rammprofil",
         "w-rammprofil",
         "aluminiumstreben",
         "wechselrichterhalter",
         "anlage",
-        "erden",
-        "gründe"
+        "erden"
       ]
     },
     {
@@ -17597,7 +17597,7 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Freiflaechensystem/SL_Rack-Freiflaeche-PfettensystemP101_Montageanleitung-DE.pdf",
       "localPdf": "data/sl-rack-documents/047-Montage-Wartungsanleitung-Freiflachensystem-Pfettensystem-P101.pdf",
       "page": 3,
-      "content": "..................................................................................................... 47 12.3. Geologie ................................................................................................................................................ 47 12.3.1. Vor Errichtung der Unterkonstruktion .................................................................................................. 47 12.3.2. Während der Errichtung der Unterkonstruktion ...................................................................................47 12.3.3. Nach Abschluss der Errichtung der Unterkonstruktion .........................................................................48 12.4. Erosion .................................................................................................................................................. 48 12.5. Anzeichen für Erosion ........................................................................................................................... 49 12.6. Mechanik der Konstruktion ...................................................................................................................50 12.7. Korrosion ...............................................................................................................................................50 12.8. Begriffserklärungen ............................................................................................................................... 51 13. DEMONTIEREN UND ENTSORGEN 53 13.1. Allgemeine Hinweise zur Demontage ................................................................................................... 53 13.2. Normen- und Rechtsgrundlagen ........................................................................................................... 53",
+      "content": "sonals ................................................................................................................. 47 12.3. Geologie ................................................................................................................................................ 47 12.3.1. Vor Errichtung der Unterkonstruktion .................................................................................................. 47 12.3.2. Während der Errichtung der Unterkonstruktion ...................................................................................47 12.3.3. Nach Abschluss der Errichtung der Unterkonstruktion .........................................................................48 12.4. Erosion .................................................................................................................................................. 48 12.5. Anzeichen für Erosion ........................................................................................................................... 49 12.6. Mechanik der Konstruktion ...................................................................................................................50 12.7. Korrosion ...............................................................................................................................................50 12.8. Begriffserklärungen ............................................................................................................................... 51 13. DEMONTIEREN UND ENTSORGEN 53 13.1. Allgemeine Hinweise zur Demontage ................................................................................................... 53 13.2. Normen- und Rechtsgrundlagen ............................................................................................",
       "keywords": [
         "errichtung",
         "unterkonstruktion",
@@ -17608,6 +17608,7 @@
         "pfettensystem",
         "p101",
         "montageanleitungen",
+        "sonals",
         "geologie",
         "vor",
         "während",
@@ -17615,8 +17616,7 @@
         "abschluss",
         "anzeichen",
         "mechanik",
-        "konstruktion",
-        "korrosion"
+        "konstruktion"
       ]
     },
     {
@@ -17627,7 +17627,7 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Freiflaechensystem/SL_Rack-Freiflaeche-PfettensystemP101_Montageanleitung-DE.pdf",
       "localPdf": "data/sl-rack-documents/047-Montage-Wartungsanleitung-Freiflachensystem-Pfettensystem-P101.pdf",
       "page": 3,
-      "content": ".......................................................................................... 53 13.2. Normen- und Rechtsgrundlagen ........................................................................................................... 53 13.3. Persönliche Schutzausrüstung (PSA) ..................................................................................................... 53 13.4. Außerbetriebnahme der Anlage ........................................................................................................... 54 13.5. Allgemein gültiger Demontageablauf .................................................................................................. 54 13.6. Materialtrennung und AVV-Abfallschlüssel ...........................................................................................56 13.7. Entsorgung ............................................................................................................................................ 56 13.8. Dokumentation ..................................................................................................................................... 56 14. PRÜFPROTOKOLL 57 15. ERGÄNZENDE UNTERLAGEN 61 15.1. Rammplan ............................................................................................................................................. 61 15.2. Zeichnungen und Layouts ..................................................................................................................... 61",
+      "content": "Demontage ................................................................................................... 53 13.2. Normen- und Rechtsgrundlagen ........................................................................................................... 53 13.3. Persönliche Schutzausrüstung (PSA) ..................................................................................................... 53 13.4. Außerbetriebnahme der Anlage ........................................................................................................... 54 13.5. Allgemein gültiger Demontageablauf .................................................................................................. 54 13.6. Materialtrennung und AVV-Abfallschlüssel ...........................................................................................56 13.7. Entsorgung ............................................................................................................................................ 56 13.8. Dokumentation ..................................................................................................................................... 56 14. PRÜFPROTOKOLL 57 15. ERGÄNZENDE UNTERLAGEN 61 15.1. Rammplan ............................................................................................................................................. 61 15.2. Zeichnungen und Layouts ..................................................................................................................... 61",
       "keywords": [
         "montage-",
         "wartungsanleitung",
@@ -17635,6 +17635,7 @@
         "pfettensystem",
         "p101",
         "montageanleitungen",
+        "demontage",
         "normen-",
         "rechtsgrundlagen",
         "persönliche",
@@ -17645,8 +17646,7 @@
         "allgemein",
         "gültiger",
         "demontageablauf",
-        "materialtrennung",
-        "avv-abfallschlüssel"
+        "materialtrennung"
       ]
     },
     {
@@ -19034,12 +19034,13 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Freiflaechensystem/SL_Rack-Freiflaeche-PfettensystemP101_Montageanleitung-DE.pdf",
       "localPdf": "data/sl-rack-documents/047-Montage-Wartungsanleitung-Freiflachensystem-Pfettensystem-P101.pdf",
       "page": 40,
-      "content": "40 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de 10. MONTAGE 10.7. Montage von Zubehörteilen Im Folgendem wird die Montage von Projektspezifischem Zubehör oder Ergänzungskomponenten gezeigt. Den genauen Lieferumfang entnehmen Sie bitte der Materialliste oder der Tischzeichnung. 10.7.1 Einteilige Druckplatten Komponenten: ▪ Druckplatte für Rammpfosten (Art.-Nr . 4270X-00) Achtung: Die passenden Schrauben und Muttern sind bereits im Lieferumfang der Druckplatte enthalten. 1. H 2. . 3. B",
+      "content": "40 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de 10. MONTAGE 10.7. Montage von Zubehörteilen Im Folgendem wird die Montage von Projektspezifischem Zubehör oder Ergänzungskomponenten gezeigt. Den genauen Lieferumfang entnehmen Sie bitte der Materialliste oder der Tischzeichnung. 10.7.1 Einteilige Druckplatten Komponenten: ▪ Druckplatte für Rammpfosten (Art.-Nr . 4270X-00) Achtung: Die passenden Schrauben und Muttern sind bereits im Lieferumfang der Druckplatte enthalten. 1. Schieben Sie die Druckplatte über das Ramm- profil. 2. Bohren Sie mit einem 18 mm Bohrer ein Durchgangsloch. 3. Befestigen Sie die Halteschraube wie darge- stellt.",
       "keywords": [
+        "sie",
         "montage",
+        "druckplatte",
         "sl-rack",
         "lieferumfang",
-        "druckplatte",
         "montage-",
         "wartungsanleitung",
         "freiflächensystem",
@@ -19052,8 +19053,7 @@
         "straße",
         "83527",
         "haag",
-        "tel",
-        "8072"
+        "tel"
       ]
     },
     {
@@ -19064,12 +19064,13 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Freiflaechensystem/SL_Rack-Freiflaeche-PfettensystemP101_Montageanleitung-DE.pdf",
       "localPdf": "data/sl-rack-documents/047-Montage-Wartungsanleitung-Freiflachensystem-Pfettensystem-P101.pdf",
       "page": 41,
-      "content": "41 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de 10. MONTAGE 10.7.2. Zweigeteilte Druckplatten – C-Rammprofil Komponenten: ▪ 2x Druckplatte C-Profil (Art.-Nr . 42702-00) ▪ 2x Sechskantschraube M16x30 (Art.-Nr . 77216-30) ▪ 2x Sechskantmutter M16 (Art.-Nr .77216-00) Die zweigeteilten Druckplatten werden mit den gleichen Komponenten zusammengebaut. Lediglich die Ausrichtung im Vergleich zum Rammprofil unterscheidet sich. 1. l 2. . 3. B 4. B",
+      "content": "41 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de 10. MONTAGE 10.7.2. Zweigeteilte Druckplatten – C-Rammprofil Komponenten: ▪ 2x Druckplatte C-Profil (Art.-Nr . 42702-00) ▪ 2x Sechskantschraube M16x30 (Art.-Nr . 77216-30) ▪ 2x Sechskantmutter M16 (Art.-Nr .77216-00) Die zweigeteilten Druckplatten werden mit den gleichen Komponenten zusammengebaut. Lediglich die Ausrichtung im Vergleich zum Rammprofil unterscheidet sich. 1. Platzieren Sie die beiden Druckplatten an den Flanken des Rammprofils. 2. Bohren Sie beidseitig mit einem 18 mm Bohrer ein Durchgangsloch. 3. Montieren Sie die Sechskantschrauben und -muttern wie dargestellt... 4. ... und ziehen diese mit Drehmoment 150 Nm fest.",
       "keywords": [
+        "druckplatten",
         "art",
         "-nr",
+        "sie",
         "sl-rack",
-        "druckplatten",
         "komponenten",
         "montage-",
         "wartungsanleitung",
@@ -19082,8 +19083,7 @@
         "münchener",
         "straße",
         "83527",
-        "haag",
-        "tel"
+        "haag"
       ]
     },
     {
@@ -19094,12 +19094,13 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Freiflaechensystem/SL_Rack-Freiflaeche-PfettensystemP101_Montageanleitung-DE.pdf",
       "localPdf": "data/sl-rack-documents/047-Montage-Wartungsanleitung-Freiflachensystem-Pfettensystem-P101.pdf",
       "page": 42,
-      "content": "42 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de 10. MONTAGE 10.7.3. Zweigeteilte Druckplatten – W-Rammprofil Komponenten: ▪ 2x Druckplatte W-Profil (Art.-Nr . 42703-00) ▪ 2x Sechskantschraube M16x30 (Art.-Nr . 77216-30) ▪ 2x Sechskantmutter M16 (Art.-Nr .77216-00) Die zweigeteilten Druckplatten werden mit den gleichen Komponenten zusammengebaut. Lediglich die Ausrichtung im Vergleich zum Rammprofil unterscheidet sich. 1. 2. . 3. B 4. B",
+      "content": "42 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de 10. MONTAGE 10.7.3. Zweigeteilte Druckplatten – W-Rammprofil Komponenten: ▪ 2x Druckplatte W-Profil (Art.-Nr . 42703-00) ▪ 2x Sechskantschraube M16x30 (Art.-Nr . 77216-30) ▪ 2x Sechskantmutter M16 (Art.-Nr .77216-00) Die zweigeteilten Druckplatten werden mit den gleichen Komponenten zusammengebaut. Lediglich die Ausrichtung im Vergleich zum Rammprofil unterscheidet sich. 1. Platzieren Sie die beiden Druckplatten an den Flanken des Rammprofils. 2. Bohren Sie beidseitig mit einem 18 mm Bohrer ein Durchgangsloch. 3. Montieren Sie die Sechskantschrauben und -muttern wie dargestellt... 4. ... und ziehen diese mit Drehmoment 150 Nm fest.",
       "keywords": [
+        "druckplatten",
         "art",
         "-nr",
+        "sie",
         "sl-rack",
-        "druckplatten",
         "komponenten",
         "montage-",
         "wartungsanleitung",
@@ -19112,8 +19113,7 @@
         "münchener",
         "straße",
         "83527",
-        "haag",
-        "tel"
+        "haag"
       ]
     },
     {
@@ -25877,7 +25877,7 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Flachdachsystem_SL_Fast_Flat/SL_Rack_Flachdachsystem-SL_Fast_Flat-Montageanleitung-DE.pdf",
       "localPdf": "data/sl-rack-documents/144-Montage-Wartungsanleitung-Flachdachsystem-SL-Fast-Flat.pdf",
       "page": 15,
-      "content": "erstärkte Korrosion, jedoch keine Schutzmaßnahmen empfohlen 2 = verstärkte Korrosion, isolierende Schutzmaßnahmen empfohlen 3 = starke Kontaktkorrosion, Metallpaarung vermeiden Metallpaarung Atmosphäre Wasser Stadt Industrie Meer Süßwasser Salzwasser Aluminium – feuerverzinkter Stahl 0 0 - 1 0 - 1 1 1 - 2 Die Angaben stellen eine unverbindliche Empfehlung der SL Rack GmbH dar und erfolgen vorbehalt- lich einer Einzelfallprüfung im Rahmen der Projektierung. 3. KORROSIONSSCHUTZ",
+      "content": "erstärkte Korrosion, jedoch keine Schutzmaßnahmen empfohlen 2 = verstärkte Korrosion, isolierende Schutzmaßnahmen empfohlen 3 = starke Kontaktkorrosion, Metallpaarung vermeiden Metallpaarung Atmosphäre Wasser Stadt Industrie Meer Süßwasser Salzwasser Aluminium – feuerverzinkter Stahl 0 0 – 1 0 – 1 1 1 – 2 Die Angaben stellen eine unverbindliche Empfehlung der SL Rack GmbH dar und erfolgen vorbehalt- lich einer Einzelfallprüfung im Rahmen der Projektierung. 3. KORROSIONSSCHUTZ",
       "keywords": [
         "korrosion",
         "schutzmaßnahmen",
@@ -26027,7 +26027,7 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Flachdachsystem_SL_Fast_Flat/SL_Rack_Flachdachsystem-SL_Fast_Flat-Montageanleitung-DE.pdf",
       "localPdf": "data/sl-rack-documents/144-Montage-Wartungsanleitung-Flachdachsystem-SL-Fast-Flat.pdf",
       "page": 19,
-      "content": "3.3. 4.4. 5.5. 6.6. 7.7. 19 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de 4.2. Verbindungskomponenten / Windschottblech FLA Universalklemme (3), Art.-Nr. 21114-00 » Zur Befestigung von Ballastwinkeln und Windleitblechen sowie Wechselrichter » Verschraubung von oben mit Torx 40 » Abmessungen: L 35 mm, B 25 mm, H 60/45 mm Zwischenstück (4), Art.-Nr. 22300-220 / -390 / -700 » Minimale Verschattung für Süd-System » Wartungsgang bei Ost-West-System » Abmessungen: 22300-200: L 220 mm, B 105 mm, H 30 mm 22300-390: L 390 mm, B 105 mm, H 30 mm 22300-700: L 700 mm, B 105 mm, H 30 mm 4. KOMPONENTEN Abb.: 5.2. Verbindungskomponenten / Windschottblech",
+      "content": "3.3. 4.4. 5.5. 6.6. 7.7. 19 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de 4.2. Verbindungskomponenten / Windschottblech FLA Universalklemme (3), Art.-Nr. 21114-00 » Zur Befestigung von Ballastwinkeln und Windleitblechen sowie Wechselrichter » Verschraubung von oben mit Torx 40 » Abmessungen: L 35 mm, B 25 mm, H 60/45 mm Zwischenstück (4), Art.-Nr. 22300-220 / -390 / -700 » Minimale Verschattung für Süd-System » Wartungsgang bei Ost-West-System » Abmessungen: 22300-200: L 220 mm, B 105 mm, H 30 mm 22300-390: L 390 mm, B 105 mm, H 30 mm 22300-700: L 700 mm, B 105 mm, H 30 mm 4. KOMPONENTEN Abb.: 4.2. Verbindungskomponenten / Windschottblech",
       "keywords": [
         "105",
         "sl-rack",
@@ -26057,7 +26057,7 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Flachdachsystem_SL_Fast_Flat/SL_Rack_Flachdachsystem-SL_Fast_Flat-Montageanleitung-DE.pdf",
       "localPdf": "data/sl-rack-documents/144-Montage-Wartungsanleitung-Flachdachsystem-SL-Fast-Flat.pdf",
       "page": 20,
-      "content": "8.8. 20 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de Viertelpunktstrebe (5), Art.-Nr. 22303-2585 » Verbindung und Stabilisierung von bis zu drei Basic Frame Reihen » Integrierte Kabelführung für effiziente Verkabelung » Abmessungen: L 2585 mm, B 16 mm, H 40 mm Windschottblech (6), Art.-Nr. 22301-2595 » Speziell für das Süd-System entwickelt » Optimierte Aerodynamik für reduzierten Ballastbedarf » Montage durch Klemmung an den Zwischenstücken » Abmessungen: L 2595 mm, B 220 mm, H 15 mm Windschottblech light (7), Art.-Nr. 22302-2595 » Geeignet für Süd- und Ost-West-System » Optimierte Aerodynamik für reduzierten Ballastbedarf » Verschraubung am Firstadapter » Abmessungen: L 2595 mm, B 145 mm, H 15 mm Ballastwinkel (8), Art.-Nr. 21116-2300 » Aufnahme von Ballaststeinen in verschiedenen Größen » Fixierung der Ballaststeine » Für Modullängen bis 2200 mm » Abmessungen: L 2300 mm, B 50 mm, H 50 mm 4.3. Abschottung / Ballastierung Abb.: 5.3. Ballastierung 4. KOMPONENTEN",
+      "content": "8.8. 20 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de Viertelpunktstrebe (5), Art.-Nr. 22303-2585 » Verbindung und Stabilisierung von bis zu drei Basic Frame Reihen » Integrierte Kabelführung für effiziente Verkabelung » Abmessungen: L 2585 mm, B 16 mm, H 40 mm Windschottblech (6), Art.-Nr. 22301-2595 » Speziell für das Süd-System entwickelt » Optimierte Aerodynamik für reduzierten Ballastbedarf » Montage durch Klemmung an den Zwischenstücken » Abmessungen: L 2595 mm, B 220 mm, H 15 mm Windschottblech light (7), Art.-Nr. 22302-2595 » Geeignet für Süd- und Ost-West-System » Optimierte Aerodynamik für reduzierten Ballastbedarf » Verschraubung am Firstadapter » Abmessungen: L 2595 mm, B 145 mm, H 15 mm Ballastwinkel (8), Art.-Nr. 21116-2300 » Aufnahme von Ballaststeinen in verschiedenen Größen » Fixierung der Ballaststeine » Für Modullängen bis 2200 mm » Abmessungen: L 2300 mm, B 50 mm, H 50 mm 4.3. Abschottung / Ballastierung Abb.: 4.3. Ballastierung 4. KOMPONENTEN",
       "keywords": [
         "art",
         "-nr",
@@ -26657,7 +26657,7 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Flachdachsystem_SL_Fast_Flat/SL_Rack_Flachdachsystem-SL_Fast_Flat-Montageanleitung-DE.pdf",
       "localPdf": "data/sl-rack-documents/144-Montage-Wartungsanleitung-Flachdachsystem-SL-Fast-Flat.pdf",
       "page": 40,
-      "content": "TO R X 4 08 M M 40 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de Platzieren Sie das Windschottblech light in den Haltenasen und fixieren Sie dieses mit Hilfe der Schraube. Achtung: Die Montage eines Windschottbleches light im O/W System ist nur dann notwendig, wenn das System durch eine Störfläche unterbrochen wird. Die genauen Berechnungen hierzu liefert das Solar.Pro.Tool 8.7. Montage Windschottblech 8.7.1. Montage Windschottblech light bei OST/WEST-Systemen 8.7.2. Montage Windschottblech bei SÜD-Systemen Hängen Sie das Windschottblech in den First- adapter ein. Fixieren Sie das Windschottblech mit Hilfe der Universalklemme. Achtung: Wird das Windschottblech am Rand eines Modulfeldes montiert, so ist ein zusätzliches Zwischenstück zu montieren. 8. MONTAGE",
+      "content": "TO R X 4 08 M M 40 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de Platzieren Sie das Windschottblech light in den Haltenasen und fixieren Sie dieses mit Hilfe der Schraube. Achtung: Die Montage eines Windschottbleches light im O/W System ist nur dann notwendig, wenn das System durch eine Störfläche unterbrochen wird. Die genauen Berechnungen hierzu liefert das Solar.Pro.Tool 8.7. Montage Windschottblech 8.7.1. Montage Windschottblech light bei OST/WEST-Systemen 8.7.2. Montage Windschottblech bei SÜD-Systemen Hängen Sie das Windschottblech in den First- adapter ein. Fixieren Sie das Windschottblech mit Hilfe der Universalklemme. Achtung: Wird das Windschottblech am Rand eines Modulfeldes montiert, so ist ein zusätzliches Zwischenstück und Bodenschuh zu montieren. 8. MONTAGE",
       "keywords": [
         "windschottblech",
         "montage",
@@ -27107,7 +27107,97 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Flachdachsystem_SL_Fast_Flat/SL_Rack_Flachdachsystem-SL_Fast_Flat-Montageanleitung-DE.pdf",
       "localPdf": "data/sl-rack-documents/144-Montage-Wartungsanleitung-Flachdachsystem-SL-Fast-Flat.pdf",
       "page": 53,
-      "content": "MONTAGE- & WARTUNGSANLEITUNG Kontaktieren Sie uns für Ihr persönliches Angebot: SL Rack GmbH Münchener Straße 1 83527 Haag i. OB E-Mail: sales@sl-rack.de Tel.: +49 8072 3767-0 www.sl-rack.de Technische Änderungen und Druckfehler vorbehalten. Stand 08/2026 V02 SL Rack YouTube SL Rack Website SL Rack Online Bestellsystem",
+      "content": "53 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de NOTIZEN",
+      "keywords": [
+        "sl-rack",
+        "montage-",
+        "wartungsanleitung",
+        "flachdachsystem",
+        "fast",
+        "flat",
+        "montageanleitungen",
+        "rack",
+        "gmbh",
+        "münchener",
+        "straße",
+        "83527",
+        "haag",
+        "tel",
+        "8072",
+        "3767-0",
+        "sales",
+        "www"
+      ]
+    },
+    {
+      "id": "doc-144-p54-65",
+      "documentId": "doc-144",
+      "title": "Montage- & Wartungsanleitung Flachdachsystem SL Fast Flat",
+      "category": "Montageanleitungen",
+      "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Flachdachsystem_SL_Fast_Flat/SL_Rack_Flachdachsystem-SL_Fast_Flat-Montageanleitung-DE.pdf",
+      "localPdf": "data/sl-rack-documents/144-Montage-Wartungsanleitung-Flachdachsystem-SL-Fast-Flat.pdf",
+      "page": 54,
+      "content": "54 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de NOTIZEN",
+      "keywords": [
+        "sl-rack",
+        "montage-",
+        "wartungsanleitung",
+        "flachdachsystem",
+        "fast",
+        "flat",
+        "montageanleitungen",
+        "rack",
+        "gmbh",
+        "münchener",
+        "straße",
+        "83527",
+        "haag",
+        "tel",
+        "8072",
+        "3767-0",
+        "sales",
+        "www"
+      ]
+    },
+    {
+      "id": "doc-144-p55-66",
+      "documentId": "doc-144",
+      "title": "Montage- & Wartungsanleitung Flachdachsystem SL Fast Flat",
+      "category": "Montageanleitungen",
+      "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Flachdachsystem_SL_Fast_Flat/SL_Rack_Flachdachsystem-SL_Fast_Flat-Montageanleitung-DE.pdf",
+      "localPdf": "data/sl-rack-documents/144-Montage-Wartungsanleitung-Flachdachsystem-SL-Fast-Flat.pdf",
+      "page": 55,
+      "content": "55 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de NOTIZEN",
+      "keywords": [
+        "sl-rack",
+        "montage-",
+        "wartungsanleitung",
+        "flachdachsystem",
+        "fast",
+        "flat",
+        "montageanleitungen",
+        "rack",
+        "gmbh",
+        "münchener",
+        "straße",
+        "83527",
+        "haag",
+        "tel",
+        "8072",
+        "3767-0",
+        "sales",
+        "www"
+      ]
+    },
+    {
+      "id": "doc-144-p56-67",
+      "documentId": "doc-144",
+      "title": "Montage- & Wartungsanleitung Flachdachsystem SL Fast Flat",
+      "category": "Montageanleitungen",
+      "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/Flachdachsystem_SL_Fast_Flat/SL_Rack_Flachdachsystem-SL_Fast_Flat-Montageanleitung-DE.pdf",
+      "localPdf": "data/sl-rack-documents/144-Montage-Wartungsanleitung-Flachdachsystem-SL-Fast-Flat.pdf",
+      "page": 56,
+      "content": "MONTAGE- & WARTUNGSANLEITUNG Kontaktieren Sie uns für Ihr persönliches Angebot: SL Rack GmbH Münchener Straße 1 83527 Haag i. OB E-Mail: sales@sl-rack.de Tel.: +49 8072 3767-0 www.sl-rack.de Technische Änderungen und Druckfehler vorbehalten. Stand 11/2026 V02 SL Rack YouTube SL Rack Website SL Rack Online Bestellsystem",
       "keywords": [
         "rack",
         "montage-",
