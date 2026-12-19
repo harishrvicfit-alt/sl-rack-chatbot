@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:38:50.288Z",
+  "generatedAt": "2026-12-19T10:08:02.180Z",
   "sourceUrl": "https://www.sl-rack.com/downloads",
   "documentCount": 103,
   "chunkCount": 1678,
@@ -709,8 +709,8 @@
       "localText": "data/sl-rack-text/135-Montageanleitung-SL-Tracker-2P.json",
       "pageCount": 66,
       "chunkCount": 90,
-      "sourceBytes": 5289123,
-      "sourceSha256": "e56be84dc4d4af15293ef387ae8e7a99d60e1b54afbe1ddbaf34b9ced8975016"
+      "sourceBytes": 4374664,
+      "sourceSha256": "fd4e2cfcb5e11edb92acc6ca7ae5ec2bd6b0d65d996d3b24834e2d77c87f59ff"
     },
     {
       "id": "doc-55",
@@ -35036,7 +35036,7 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/SL_Tracker/SL_Rack-Freiflaeche-Tracker-2P_Montageanl-DE.pdf",
       "localPdf": "data/sl-rack-documents/135-Montageanleitung-SL-Tracker-2P.pdf",
       "page": 33,
-      "content": "33 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de 4 Verschrauben Sie das Oberteil des Stehlagers inklusive des Sicherungsbügels mit der Unter- seite und der Pfostenverlängerung. Sechskantschraube M16 x 140, Art.-Nr . 71216-140 Sechskantmutter M16, Art.-Nr . 77216-00 Drehmoment: 50 Nm 11. MONTAGE",
+      "content": "33 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de 4 Verschrauben Sie das Oberteil des Stehlagers inklusive des Sicherungsbügels mit der Unter- seite und der Pfostenverlängerung. Sechskantschraube M16 x 140, Art.-Nr . 71216-180 Sechskantmutter M16, Art.-Nr . 77216-00 Drehmoment: 75 Nm 11. MONTAGE",
       "keywords": [
         "sl-rack",
         "des",
@@ -35306,26 +35306,26 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/SL_Tracker/SL_Rack-Freiflaeche-Tracker-2P_Montageanl-DE.pdf",
       "localPdf": "data/sl-rack-documents/135-Montageanleitung-SL-Tracker-2P.pdf",
       "page": 42,
-      "content": "42 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de 11. MONTAGE 2 Befestigen Sie die Module wie gezeigt am ersten Modultragprofil des Tisches. Sechskantschraube M8 x 16: Art.-Nr . 71208-16 Sechskantmutter M8: Art.-Nr . 77208-00 Drehmoment 25 Nm Achtung: Je nach Modultyp kann auch eine Befestigung mit M6 Schrauben benötigt werden. Die benötigten Befestigungsschrauben sind vor Projektbeginn zu ermitteln. Sechskantschraube M6x16 Art.-Nr 71206-16 Sechskantmutter M6: 77206-00 3.1 Befestigen Sie das Modultragprofil am Vierkant- rohr. 3.2 Befestigen Sie das Modul am Modultragprofil. Sechskantschraube M8 x 20 : Art.-Nr . 71208-20 Sechskantmutter M8: Art.-Nr . 77208-00 Drehmoment 25 Nm 11.5. Befestigung Module 1 Legen Sie die Module auf die Modultrag profile. 3 Schieben Sie das nächste Modultragprofil unter die Befestigungspunkte des Moduls. Achtung: Prüfen Sie vor der Befestigung die Rechtwinkligkeit der Modultragprofile!",
+      "content": "42 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de 11. MONTAGE 2 Befestigen Sie die Module wie gezeigt am ersten Modultragprofil des Tisches. Sechskantschraube M8 x 16: Art.-Nr . 71208-16 Sechskantmutter M8: Art.-Nr . 77208-00 Drehmoment 25 Nm Achtung: Je nach Modultyp kann auch eine Befestigung mit M6 Schrauben benötigt werden. Die benötigten Befestigungsschrauben sind vor Projektbeginn zu ermitteln. Sechskantschraube M6x16 Art.-Nr 71206-16 Sechskantmutter M6: 77206-00 11.5. Befestigung Module 1 Legen Sie die Module auf die Modultrag profile. 3 Schieben Sie das nächste Modultragprofil unter die Befestigungspunkte des Moduls. Achtung: Prüfen Sie vor der Befestigung die Rechtwinkligkeit der Modultragprofile!",
       "keywords": [
         "sie",
+        "module",
         "art",
         "-nr",
-        "modultragprofil",
-        "befestigen",
-        "module",
-        "sechskantschraube",
-        "sechskantmutter",
         "befestigung",
         "sl-rack",
+        "modultragprofil",
         "des",
-        "77208-00",
-        "drehmoment",
+        "sechskantschraube",
+        "sechskantmutter",
         "achtung",
         "vor",
         "montageanleitung",
         "tracker",
-        "montageanleitungen"
+        "montageanleitungen",
+        "rack",
+        "gmbh",
+        "münchener"
       ]
     },
     {
@@ -35336,15 +35336,9 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/SL_Tracker/SL_Rack-Freiflaeche-Tracker-2P_Montageanl-DE.pdf",
       "localPdf": "data/sl-rack-documents/135-Montageanleitung-SL-Tracker-2P.pdf",
       "page": 43,
-      "content": "43 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de 11. MONTAGE 4 Befestigen Sie fortlaufend die restlichen Module des Tisches. 5 Befestigen Sie die Module an den vorgesehenen Befestigungspunkten des Modulrahmens. Achtung: Prüfen Sie die Zulassung der Befesti- gungspunkte mit dem Modulhersteller . Sechskantschraube M8 x 20, Art.-Nr 71208-20 Sechskantmutter M8, Art.-Nr . 77208-00 Drehmoment: 25 Nm",
+      "content": "43 SL Rack GmbH | Münchener Straße 1 | 83527 Haag i. OB | Tel: +49 8072 3767-0 | sales@sl-rack.de | www.sl-rack.de 11. MONTAGE",
       "keywords": [
-        "sie",
         "sl-rack",
-        "befestigen",
-        "module",
-        "des",
-        "art",
-        "-nr",
         "montageanleitung",
         "tracker",
         "montageanleitungen",
@@ -35355,7 +35349,11 @@
         "83527",
         "haag",
         "tel",
-        "8072"
+        "8072",
+        "3767-0",
+        "sales",
+        "www",
+        "montage"
       ]
     },
     {
@@ -36200,7 +36198,7 @@
       "sourceUrl": "https://www.sl-rack.com/fileadmin/user_upload/downloads/Montageanleitungen/SL_Tracker/SL_Rack-Freiflaeche-Tracker-2P_Montageanl-DE.pdf",
       "localPdf": "data/sl-rack-documents/135-Montageanleitung-SL-Tracker-2P.pdf",
       "page": 66,
-      "content": "MONTAGE- & WARTUNGSANLEITUNG Kontaktieren Sie uns für Ihr persönliches Angebot: SL Rack GmbH Münchener Straße 1 83527 Haag i. OB E-Mail: sales@sl-rack.de Tel.: +49 8072 3767-0 www.sl-rack.de Technische Änderungen und Druckfehler vorbehalten. Stand 09/2026 V01 SL Rack YouTube SL Rack Website SL Rack Online Bestellsystem",
+      "content": "MONTAGE- & WARTUNGSANLEITUNG Kontaktieren Sie uns für Ihr persönliches Angebot: SL Rack GmbH Münchener Straße 1 83527 Haag i. OB E-Mail: sales@sl-rack.de Tel.: +49 8072 3767-0 www.sl-rack.de Technische Änderungen und Druckfehler vorbehalten. Stand 12/2026 V02 SL Rack YouTube SL Rack Website SL Rack Online Bestellsystem",
       "keywords": [
         "rack",
         "sl-rack",
